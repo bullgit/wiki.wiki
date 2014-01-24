@@ -1,1 +1,1 @@
-![SUCH BULL | VERY GIT](http://cdn.memegenerator.net/instances/500x/43689240.jpg =150x)
+<img src="http://cdn.memegenerator.net/instances/500x/43689240.jpg" width="150"/>

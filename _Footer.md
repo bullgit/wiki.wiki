@@ -1,1 +1,1 @@
-the [[bullgit]] wiki - a wiki of awesomeness <span style="float: right">[Home](https://github.com/bullgit/wiki/wiki) | [Pages](https://github.com/bullgit/wiki/wiki/_pages) | [History](https://github.com/bullgit/wiki/wiki/_history)</span>
+the [[bullgit]] wiki - a wiki of awesomeness &raquo; [Home](https://github.com/bullgit/wiki/wiki) | [Pages](https://github.com/bullgit/wiki/wiki/_pages) | [History](https://github.com/bullgit/wiki/wiki/_history)

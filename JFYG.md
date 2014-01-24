@@ -1,0 +1,1 @@
+abbreviation for **Just Fuck You, [[Gitch]]** or **Just [[Fork You]], Gitch**

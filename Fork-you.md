@@ -1,0 +1,1 @@
+the [[gitch]]-way of saying "Fuck you" in a nice *not-so-mean* way

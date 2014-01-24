@@ -1,6 +1,6 @@
 welcome to [[awesomeness]]!
 
-### what is bullgit?
+## what is bullgit?
 
 bullsh... bullgit
 

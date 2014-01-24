@@ -1,1 +1,1 @@
-the [[bullgit]] wiki - a wiki of [[awesomeness]] | [Home](https://github.com/bullgit/wiki/wiki) | [Pages](https://github.com/bullgit/wiki/wiki/_pages) | [History](https://github.com/bullgit/wiki/wiki/_history)
+the [[bullgit]] wiki - a wiki of awesomeness | [Home](https://github.com/bullgit/wiki/wiki) | [Pages](https://github.com/bullgit/wiki/wiki/_pages) | [History](https://github.com/bullgit/wiki/wiki/_history)

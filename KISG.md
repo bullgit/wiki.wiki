@@ -6,4 +6,4 @@ The **KISG** method can be used in lots of contexts.
 
 ### Example : 
 
-`Dude ! Please **KISG** ! Its a bit too complicated`
+_Dude ! Please **KISG** ! Its a bit too complicated_

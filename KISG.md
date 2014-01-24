@@ -1,4 +1,4 @@
-#KISG 
+
 
 **KISG** means literally : **K**eep **I**t **S**imple **Gitch** .
 

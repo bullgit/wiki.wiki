@@ -1,6 +1,6 @@
 A **Gitch** (_plural: **Gitches**_) is an official member of [[bullgit]].
 
-### Examples
+## Examples
 
 - "You dirty Gitch!"
 - "[[Fork you]], Gitch!"

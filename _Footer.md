@@ -1,1 +1,1 @@
-the [[bullgit]] wiki - a wiki of awesomeness - done by [[gitches|gitch]]
+the [[bullgit]] wiki - a wiki of [[awesomeness]] - done by [[gitches|gitch]]

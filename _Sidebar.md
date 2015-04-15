@@ -1,1 +1,1 @@
-<img src="http://cdn.memegenerator.net/instances/500x/43689240.jpg" width="208"/>
+<img src="https://raw.githubusercontent.com/bullgit/wiki/master/suchbull.jpg" width="208"/>
